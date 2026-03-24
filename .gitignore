@@ -1,0 +1,16 @@
+# Build artifacts
+build/
+
+# Nsight report files (too large for git — screenshots in repo instead)
+*.nsys-rep
+*.sqlite
+*.ncu-rep
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
